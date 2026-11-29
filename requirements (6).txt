@@ -1,0 +1,1 @@
+jupyter\nipykernel\nnbformat\npandas\nmatplotlib\n
